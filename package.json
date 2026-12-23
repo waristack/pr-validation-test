@@ -1,0 +1,13 @@
+{
+  "name": "waristack-pr-validation-test",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Throwaway repository for testing Waristack PR validation end to end.",
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "is-number": "^7.0.0"
+  }
+}
